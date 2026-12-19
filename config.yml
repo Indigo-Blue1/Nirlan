@@ -1,0 +1,23 @@
+# LSPatch 与模块设置
+LSPatch:
+  repo: "JingMatrix/LSPatch"
+
+modules:
+  QAuxiliary: true
+  XAutoDaily: false
+  TSBattery: false
+  QQCleaner: false
+  custom:
+    enable: false
+    list: []
+
+QQ:
+  custom:
+    enable: true
+    version: "9.1.52"
+    url: "https://downv6.qq.com/qqweb/QQ_1/android_apk/Android_9.1.52_64.apk"
+  latest:
+    enable: false
+
+force:
+  enable: true
